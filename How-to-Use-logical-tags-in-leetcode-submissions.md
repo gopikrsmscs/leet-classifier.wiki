@@ -1,4 +1,4 @@
-Welcome to the leet-classifier wiki!
+
 #Instructions to Use
 
 ## LeetCode Submission Tags
